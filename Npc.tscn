@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ccijffkhwiqym"]
+
+[ext_resource type="Script" uid="uid://bkc47rmf7gqfs" path="res://npc.gd" id="1_sdap6"]
+
+[node name="Npc" type="Node3D" unique_id=1637557480]
+script = ExtResource("1_sdap6")

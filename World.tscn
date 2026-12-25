@@ -1,23 +1,22 @@
 [gd_scene format=3 uid="uid://co8bbvhkgdnsr"]
 
+[ext_resource type="Script" uid="uid://1i4bf6ehqa7k" path="res://world.gd" id="1_6w02q"]
 [ext_resource type="PackedScene" uid="uid://c703nxjmxsxbp" path="res://Player.tscn" id="1_c6gwx"]
+[ext_resource type="PackedScene" uid="uid://ccijffkhwiqym" path="res://Npc.tscn" id="2_1fphk"]
 [ext_resource type="Image" uid="uid://blfnbb1g5br8n" path="res://World/Heightmap_0_0.res" id="2_2dftf"]
 [ext_resource type="Texture2D" uid="uid://bbx62up4vmjgd" path="res://Terrain/Grass005_1K-JPG/Grass005_1K-JPG_Color.jpg" id="2_sjtuv"]
 [ext_resource type="Texture2D" uid="uid://c4pavtlf5snf" path="res://Terrain/Grass005_1K-JPG/Grass005_1K-JPG_NormalGL.jpg" id="3_cvq6i"]
 [ext_resource type="PackedScene" uid="uid://b3228rvi40n5f" path="res://rumah3.tscn" id="3_js7pq"]
 [ext_resource type="Texture2D" uid="uid://c4sk0wk3sgkmy" path="res://Terrain/Grass005_1K-JPG/Grass005_1K-JPG_Roughness.jpg" id="4_6tx0c"]
-[ext_resource type="PackedScene" path="res://Rumah2Tingkat.tscn" id="4_eu7l1"]
-[ext_resource type="Script" uid="uid://dgqq1tf8prx5s" path="res://addons/proton_scatter/src/scatter.gd" id="5_ee7l0"]
+[ext_resource type="PackedScene" uid="uid://bh6y71ukhbanf" path="res://Asset/Rumah2Tingkat.tscn" id="4_eu7l1"]
 [ext_resource type="Image" uid="uid://bmfpkk7owanax" path="res://World/Splatmap_0_0_0.res" id="6_0to5b"]
-[ext_resource type="Script" uid="uid://ba8jou0xje0c7" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="6_gn8l5"]
-[ext_resource type="Script" uid="uid://b5s7ggmsi8g5u" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="7_6w02q"]
-[ext_resource type="Script" uid="uid://gjjh4mw1wn51" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="8_1fphk"]
-[ext_resource type="Script" uid="uid://b0332hlb7q5t1" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="9_sjtuv"]
-[ext_resource type="Script" uid="uid://dc4rwlje6dfca" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="10_cvq6i"]
-[ext_resource type="Script" uid="uid://it6ja2wjneak" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="11_6tx0c"]
-[ext_resource type="Script" uid="uid://c85i0481q4uog" path="res://addons/proton_scatter/src/scatter_item.gd" id="12_0to5b"]
-[ext_resource type="Script" uid="uid://dx7e7heldjwmg" path="res://addons/proton_scatter/src/scatter_shape.gd" id="13_5j71u"]
-[ext_resource type="Script" uid="uid://devkng6iaf5do" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="14_jyqkj"]
+[ext_resource type="PackedScene" path="res://Alam.tscn" id="alam"]
+[ext_resource type="Texture2D" uid="uid://tqeaoor2vfyd" path="res://Terrain/Dirt/Dirt_Color.jpg" id="Dirt_Color"]
+[ext_resource type="Texture2D" uid="uid://bxmy8dy3guo8t" path="res://Terrain/Dirt/Dirt_NormalGL.jpg" id="Dirt_NormalGL"]
+[ext_resource type="Texture2D" uid="uid://csj0rwaoovpw6" path="res://Terrain/Dirt/Dirt_Roughness.jpg" id="Dirt_Roughness"]
+[ext_resource type="Texture2D" uid="uid://bkhxy2h702wn4" path="res://Terrain/Rock/Rock_Color.jpg" id="Rock_Color"]
+[ext_resource type="Texture2D" uid="uid://ftrxrns35ouk" path="res://Terrain/Rock/Rock_NormalGL.jpg" id="Rock_NormalGL"]
+[ext_resource type="Texture2D" uid="uid://demdt1rw7l5lj" path="res://Terrain/Rock/Rock_Roughness.jpg" id="Rock_Roughness"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2dftf"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -36,8 +35,18 @@ albedoTexture = ExtResource("2_sjtuv")
 normalTexture = ExtResource("3_cvq6i")
 roughnessTexture = ExtResource("4_6tx0c")
 
+[sub_resource type="TextureSetResource" id="tsDirt"]
+albedoTexture = ExtResource("Dirt_Color")
+normalTexture = ExtResource("Dirt_NormalGL")
+roughnessTexture = ExtResource("Dirt_Roughness")
+
+[sub_resource type="TextureSetResource" id="tsRock"]
+albedoTexture = ExtResource("Rock_Color")
+normalTexture = ExtResource("Rock_NormalGL")
+roughnessTexture = ExtResource("Rock_Roughness")
+
 [sub_resource type="TextureSetsResource" id="TextureSetsResource_120h4"]
-textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_04w33")])
+textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_04w33"), SubResource("tsDirt"), SubResource("tsRock")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_bcbcq"]
 heightMapImage = ExtResource("2_2dftf")
@@ -46,45 +55,20 @@ splatmapsImage = Array[Image]([ExtResource("6_0to5b")])
 [sub_resource type="ZonesResource" id="ZonesResource_js7pq"]
 zones = Array[ZoneResource]([SubResource("ZoneResource_bcbcq")])
 
-[sub_resource type="Resource" id="Resource_ee7l0"]
-script = ExtResource("8_1fphk")
-amount = 30
-restrict_height = true
-reference_frame = 1
+[sub_resource type="StandardMaterial3D" id="airmat"]
+transparency = 1
+albedo_color = Color(0.09, 0.32, 0.45, 0.8)
+roughness = 0.08
 
-[sub_resource type="Resource" id="Resource_gn8l5"]
-script = ExtResource("9_sjtuv")
-position = Vector3(0.15, 0.15, 0.15)
-rotation = Vector3(20, 360, 20)
-scale = Vector3(0.1, 0.1, 0.1)
-reference_frame = 2
-
-[sub_resource type="Resource" id="Resource_6w02q"]
-script = ExtResource("10_cvq6i")
-offset_step = 0.2
-consecutive_step_multiplier = 0.75
-restrict_height = true
-
-[sub_resource type="Resource" id="Resource_1fphk"]
-script = ExtResource("11_6tx0c")
-ray_length = 5.0
-ray_offset = 5.0
-remove_points_on_miss = false
-
-[sub_resource type="Resource" id="Resource_sjtuv"]
-script = ExtResource("6_gn8l5")
-stack = Array[ExtResource("7_6w02q")]([SubResource("Resource_ee7l0"), SubResource("Resource_gn8l5"), SubResource("Resource_6w02q"), SubResource("Resource_1fphk")])
-
-[sub_resource type="Resource" id="Resource_ra5lk"]
-script = ExtResource("14_jyqkj")
-size = Vector3(100, 1, 100)
-metadata/_custom_type_script = "uid://devkng6iaf5do"
-
-[sub_resource type="Resource" id="Resource_cvq6i"]
-script = ExtResource("14_jyqkj")
-size = Vector3(70.46756, 1, 67.94211)
+[sub_resource type="PlaneMesh" id="airmesh"]
+material = SubResource("airmat")
+size = Vector2(1200, 1200)
 
 [node name="World" type="Node3D" unique_id=233451785]
+script = ExtResource("1_6w02q")
+
+[node name="Npc" parent="." unique_id=1637557480 instance=ExtResource("2_1fphk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2146962638]
 environment = SubResource("Environment_js7pq")
@@ -106,39 +90,22 @@ metadata/_edit_lock_ = false
 [node name="Rumah\'" type="Node" parent="." unique_id=1799258058]
 
 [node name="Node3D" parent="Rumah\'" unique_id=1856065613 instance=ExtResource("3_js7pq")]
-transform = Transform3D(0.9716179, 0, -0.23655584, 0, 1, 0, 0.23655584, 0, 0.9716179, 4.9429054, 1.7066879, -21.545458)
+transform = Transform3D(0.9716179, 0, -0.23655584, 0, 1, 0, 0.23655584, 0, 0.9716179, 4.9429054, 0.10960674, -21.545458)
 
 [node name="Node3D3" parent="Rumah\'" unique_id=311724422 instance=ExtResource("3_js7pq")]
-transform = Transform3D(-0.71706444, 0, 0.6970068, 0, 1, 0, -0.6970068, 0, -0.71706444, 4.9429054, 1.7066879, 20.794664)
+transform = Transform3D(-0.71706444, 0, 0.6970068, 0, 1, 0, -0.6970068, 0, -0.71706444, 4.9429054, -0.2923813, 20.794664)
 
 [node name="Node3D4" parent="Rumah\'" unique_id=316905492 instance=ExtResource("3_js7pq")]
-transform = Transform3D(0.91476864, 0.003456201, 0.4039629, -0.0025979332, 0.99999297, -0.002672693, -0.4039695, 0.0013954272, 0.9147714, -24.910528, 1.7066879, -20.104967)
+transform = Transform3D(0.91476864, 0.003456201, 0.4039629, -0.0025979332, 0.99999297, -0.002672693, -0.4039695, 0.0013954272, 0.9147714, -24.910528, -0.29331207, -20.104967)
 
 [node name="Node3D2" parent="Rumah\'" unique_id=696994370 instance=ExtResource("4_eu7l1")]
-transform = Transform3D(0.6824232, 0, -0.7309573, 0, 1, 0, 0.7309573, 0, 0.6824232, 31.466074, 1.8767204, 0.16511059)
+transform = Transform3D(0.6824232, 0, -0.7309573, 0, 1, 0, 0.7309573, 0, 0.6824232, 31.466074, -0.044714928, 0.16511059)
 
 [node name="Node3D5" parent="Rumah\'" unique_id=1032431449 instance=ExtResource("4_eu7l1")]
-transform = Transform3D(-0.50886065, 0, 0.8608489, 0, 1, 0, -0.8608489, 0, -0.50886065, -18.274897, 1.8767204, 0.16511059)
+transform = Transform3D(-0.50886065, 0, 0.8608489, 0, 1, 0, -0.8608489, 0, -0.50886065, -18.274897, -0.12327957, 0.16511059)
 
-[node name="ProtonScatter" type="Node3D" parent="." unique_id=1199373379]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.85634, 0, 0)
-script = ExtResource("5_ee7l0")
-modifier_stack = SubResource("Resource_sjtuv")
-Performance/use_chunks = true
-Performance/chunk_dimensions = Vector3(15, 15, 15)
-metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+[node name="Laut" type="MeshInstance3D" parent="." unique_id=274535928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0021429062, -1.299999, -0.03896475)
+mesh = SubResource("airmesh")
 
-[node name="ScatterItem" type="Node3D" parent="ProtonScatter" unique_id=55658648]
-script = ExtResource("12_0to5b")
-path = "uid://cenwry066b0hp"
-
-[node name="ScatterShape" type="Node3D" parent="ProtonScatter" unique_id=1670032166]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
-script = ExtResource("13_5j71u")
-shape = SubResource("Resource_ra5lk")
-
-[node name="ScatterShape2" type="Node3D" parent="ProtonScatter" unique_id=15661624]
-transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
-script = ExtResource("13_5j71u")
-negative = true
-shape = SubResource("Resource_cvq6i")
+[node name="Alam" parent="." unique_id=414941276 instance=ExtResource("alam")]
