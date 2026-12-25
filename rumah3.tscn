@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://b3228rvi40n5f"]
+
+[ext_resource type="PackedScene" uid="uid://v1t2m8duqb48" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight.gltf" id="1_xe3lr"]
+[ext_resource type="PackedScene" uid="uid://c5c4psy4xliok" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x8.gltf" id="2_qpbjr"]
+[ext_resource type="PackedScene" uid="uid://brpg1ws5k1wf2" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/FBX/Roof_Front_Brick6.fbx" id="3_ykxxy"]
+[ext_resource type="PackedScene" uid="uid://cp3co0cer6mnm" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Flat.gltf" id="4_fel8b"]
+[ext_resource type="PackedScene" uid="uid://bc68wd280xngy" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/FBX/Door_1_Round.fbx" id="5_qwrgd"]
+[ext_resource type="PackedScene" uid="uid://ccrqr7wo0n25l" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/FBX/DoorFrame_Round_Brick.fbx" id="6_uwt00"]
+[ext_resource type="PackedScene" uid="uid://xq1i0oak01w7" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/FBX/Window_Wide_Round1.fbx" id="7_2df8q"]
+[ext_resource type="PackedScene" uid="uid://vks0si5xkd63" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_Dormer_RoundTile.gltf" id="8_376hd"]
+
+[node name="Node3D" type="Node3D" unique_id=1856065613]
+
+[node name="Wall_Plaster_Straight2" parent="." unique_id=2083527320 instance=ExtResource("1_xe3lr")]
+
+[node name="Wall_Plaster_Straight24" parent="." unique_id=1281696324 instance=ExtResource("1_xe3lr")]
+
+[node name="Wall_Plaster_Straight4" parent="." unique_id=1650282826 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+
+[node name="Wall_Plaster_Straight3" parent="." unique_id=727974757 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+
+[node name="Wall_Plaster_Straight5" parent="." unique_id=2118865851 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Wall_Plaster_Straight6" parent="." unique_id=2016351894 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="Wall_Plaster_Straight13" parent="." unique_id=2144639256 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
+[node name="Wall_Plaster_Straight16" parent="." unique_id=1505070641 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(0.17364822, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, 0.17364822, 11.15, 0, -1)
+
+[node name="Wall_Plaster_Straight7" parent="." unique_id=2023806170 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="Wall_Plaster_Straight8" parent="." unique_id=598551058 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -8)
+
+[node name="Wall_Plaster_Straight15" parent="." unique_id=1637725170 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2, 0, -8)
+
+[node name="Wall_Plaster_Straight9" parent="." unique_id=1870915343 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2, 0, -8)
+
+[node name="Wall_Plaster_Straight10" parent="." unique_id=1483499712 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4, 0, -8)
+
+[node name="Wall_Plaster_Straight11" parent="." unique_id=976587923 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6, 0, -8)
+
+[node name="Wall_Plaster_Straight12" parent="." unique_id=630133072 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 0, -8)
+
+[node name="Wall_Plaster_Straight14" parent="." unique_id=235355808 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, 0, -8)
+
+[node name="Wall_Plaster_Straight17" parent="." unique_id=1778196921 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-0.17364822, 0, 0.98480785, 0, 1, 0, -0.98480785, 0, -0.17364822, 11.15, 0, -7)
+
+[node name="Wall_Plaster_Straight18" parent="." unique_id=382294833 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-4.371138e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.371138e-08, 11.35, 0, -5)
+
+[node name="Wall_Plaster_Straight19" parent="." unique_id=1157864484 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-4.371138e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.371138e-08, 11.35, 0, -3)
+
+[node name="Wall_Plaster_Straight20" parent="." unique_id=832592177 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(0.17364822, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, 0.17364822, -3.1, 0, -1)
+
+[node name="Wall_Plaster_Straight21" parent="." unique_id=1424166837 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(-0.1736482, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, -0.1736482, -3.1, 0, -7)
+
+[node name="Wall_Plaster_Straight22" parent="." unique_id=364589529 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1.1924879e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 1.1924879e-08, -3.3, 0, -5)
+
+[node name="Wall_Plaster_Straight23" parent="." unique_id=201617071 instance=ExtResource("1_xe3lr")]
+transform = Transform3D(1.1924879e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, 1.1924879e-08, -3.3, 0, -3)
+
+[node name="Roof_RoundTiles_4x82" parent="." unique_id=556171058 instance=ExtResource("2_qpbjr")]
+transform = Transform3D(-6.9938224e-08, 0, 1.6, 0, 1.6, 0, -1.6, 0, -6.9938224e-08, 4, 3.5, -4)
+
+[node name="Roof_Front_Brick6" parent="." unique_id=1470606830 instance=ExtResource("3_ykxxy")]
+transform = Transform3D(-5.6824803e-08, 0, -1.3, 0, 1.3, 0, 1.3, 0, -5.6824803e-08, 11, 3, -4)
+
+[node name="Roof_Front_Brick7" parent="." unique_id=1138967748 instance=ExtResource("3_ykxxy")]
+transform = Transform3D(-5.6824803e-08, 0, 1.3, 0, 1.3, 0, -1.3, 0, -5.6824803e-08, -3, 3, -4)
+
+[node name="Wall_Plaster_Door_Flat2" parent="." unique_id=271960964 instance=ExtResource("4_fel8b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="Door_1_Round" parent="." unique_id=848335429 instance=ExtResource("5_qwrgd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 0)
+
+[node name="DoorFrame_Round_Brick" parent="." unique_id=619745867 instance=ExtResource("6_uwt00")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="Window_Wide_Round1" parent="." unique_id=466087505 instance=ExtResource("7_2df8q")]
+
+[node name="Window_Wide_Round2" parent="." unique_id=1391665176 instance=ExtResource("7_2df8q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="Roof_Dormer_RoundTile2" parent="." unique_id=1482758693 instance=ExtResource("8_376hd")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 6, -3.3)
+
+[node name="Roof_Dormer_RoundTile3" parent="." unique_id=1710186500 instance=ExtResource("8_376hd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 6, -4.4)
