@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://deqmvatc7lagj"
+path="res://.godot/imported/battlement-corner-inner.obj-ed6c6b2d3ff719e1f517699c16676844.mesh"
+
+[deps]
+
+files=["res://.godot/imported/battlement-corner-inner.obj-ed6c6b2d3ff719e1f517699c16676844.mesh"]
+
+source_file="res://kenney_retro-fantasy-kit/Models/OBJ format/battlement-corner-inner.obj"
+dest_files=["res://.godot/imported/battlement-corner-inner.obj-ed6c6b2d3ff719e1f517699c16676844.mesh", "res://.godot/imported/battlement-corner-inner.obj-ed6c6b2d3ff719e1f517699c16676844.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
