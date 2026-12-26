@@ -105,7 +105,7 @@ transform = Transform3D(0.6824232, 0, -0.7309573, 0, 1, 0, 0.7309573, 0, 0.68242
 transform = Transform3D(-0.50886065, 0, 0.8608489, 0, 1, 0, -0.8608489, 0, -0.50886065, -18.274897, -0.12327957, 0.16511059)
 
 [node name="Laut" type="MeshInstance3D" parent="." unique_id=274535928]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0021429062, -1.299999, -0.03896475)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12247372, -1.6125772, 0.061644077)
 mesh = SubResource("airmesh")
 
 [node name="Alam" parent="." unique_id=414941276 instance=ExtResource("alam")]
