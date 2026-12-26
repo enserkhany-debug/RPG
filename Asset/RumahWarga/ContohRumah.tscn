@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah01_Kecil.tscn" id="0"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah02_BatuCerobong.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah03_Sedang.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah04_Panjang.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah05_DuaLantai.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah06_Balkon.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah07_Loteng.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah08_BentukL.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah09_Teras.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://RumahWarga/Rumah10_Juragan.tscn" id="9"]
+
+[sub_resource type="Environment" id="e"]
+background_mode = 1
+background_color = Color(0.5, 0.65, 0.8, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6, 0.6, 0.65, 1)
+
+[node name="ContohRumah" type="Node3D"]
+
+[node name="Env" type="WorldEnvironment" parent="."]
+environment = SubResource("e")
+
+[node name="Matahari" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Kamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.819, 0.574, 0, -0.574, 0.819, 0, 34, 52)
+current = true
+
+[node name="Rumah01_Kecil" parent="." instance=ExtResource("0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, 0, -8)
+
+[node name="Rumah02_BatuCerobong" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -8)
+
+[node name="Rumah03_Sedang" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+
+[node name="Rumah04_Panjang" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -8)
+
+[node name="Rumah05_DuaLantai" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 0, -8)
+
+[node name="Rumah06_Balkon" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, 0, 8)
+
+[node name="Rumah07_Loteng" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 8)
+
+[node name="Rumah08_BentukL" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+
+[node name="Rumah09_Teras" parent="." instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 8)
+
+[node name="Rumah10_Juragan" parent="." instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 0, 8)

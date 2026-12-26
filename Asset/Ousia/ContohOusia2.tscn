@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Gereja.tscn" id="0"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah3.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah4.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah5.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah6.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah7.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah8.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah9.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah10.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Petani.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Blacksmith.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Guild.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Penginapan.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_TokoPedagang.tscn" id="13"]
+
+[sub_resource type="Environment" id="e"]
+background_mode = 1
+background_color = Color(0.5, 0.65, 0.8, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6, 0.6, 0.65, 1)
+
+[node name="ContohRumah" type="Node3D"]
+
+[node name="Env" type="WorldEnvironment" parent="."]
+environment = SubResource("e")
+
+[node name="Matahari" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Kamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.819, 0.574, 0, -0.574, 0.819, 0, 34, 52)
+current = true
+
+[node name="Ousia_Gereja" parent="." instance=ExtResource("0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36, 0, -24)
+
+[node name="Ousia_Rumah3" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, -24)
+
+[node name="Ousia_Rumah4" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
+
+[node name="Ousia_Rumah5" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -24)
+
+[node name="Ousia_Rumah6" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, -24)
+
+[node name="Ousia_Rumah7" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36, 0, 0)
+
+[node name="Ousia_Rumah8" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+
+[node name="Ousia_Rumah9" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Ousia_Rumah10" parent="." instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="Ousia_Petani" parent="." instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 0)
+
+[node name="Ousia_Blacksmith" parent="." instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36, 0, 24)
+
+[node name="Ousia_Guild" parent="." instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 24)
+
+[node name="Ousia_Penginapan" parent="." instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 24)
+
+[node name="Ousia_TokoPedagang" parent="." instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 24)

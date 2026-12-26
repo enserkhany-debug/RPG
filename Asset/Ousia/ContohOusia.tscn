@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Kuil.tscn" id="0"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Menara.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Gerbang.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah1.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://Ousia/Ousia_Rumah2.tscn" id="4"]
+
+[sub_resource type="Environment" id="e"]
+background_mode = 1
+background_color = Color(0.5, 0.65, 0.8, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6, 0.6, 0.65, 1)
+
+[node name="ContohRumah" type="Node3D"]
+
+[node name="Env" type="WorldEnvironment" parent="."]
+environment = SubResource("e")
+
+[node name="Matahari" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Kamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.819, 0.574, 0, -0.574, 0.819, 0, 34, 52)
+current = true
+
+[node name="Ousia_Kuil" parent="." instance=ExtResource("0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14)
+
+[node name="Ousia_Menara" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -10)
+
+[node name="Ousia_Gerbang" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="Ousia_Rumah1" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 6)
+
+[node name="Ousia_Rumah2" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 4)

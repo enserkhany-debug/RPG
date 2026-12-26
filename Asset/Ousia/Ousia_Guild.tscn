@@ -1,0 +1,722 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Ousia/cahaya.gd" id="c"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Straight.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Wood.gltf" id="2"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_WoodDark.gltf" id="3"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Round_WoodDark.gltf" id="4"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Door_1_Round.gltf" id="5"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Door_2_Flat.gltf" id="6"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark.gltf" id="7"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Prop_Chimney.gltf" id="8"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Prop_Crate.gltf" id="9"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Prop_Support.gltf" id="10"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Prop_Vine1.gltf" id="11"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4.gltf" id="12"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8.gltf" id="13"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x4.gltf" id="14"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x10.gltf" id="15"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight.gltf" id="16"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Thin_Round.gltf" id="17"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Flat.gltf" id="18"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.gltf" id="19"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_WoodGrid.gltf" id="20"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Flat.gltf" id="21"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Round.gltf" id="22"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Straight.gltf" id="23"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Wide_Round.gltf" id="24"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Round_Open.gltf" id="25"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Round1.gltf" id="26"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Window_Wide_Flat1.gltf" id="27"]
+[ext_resource type="PackedScene" path="res://Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Window_Wide_Round1.gltf" id="28"]
+
+[sub_resource type="BoxShape3D" id="b0"]
+size = Vector3(8, 9, 10)
+
+[sub_resource type="BoxShape3D" id="b1"]
+size = Vector3(4, 6, 4)
+
+[node name="Ousia_Guild" type="Node3D"]
+script = ExtResource("c")
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_1" parent="." instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 5)
+
+[node name="Window_Wide_Round1_1" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 5)
+
+[node name="Wall_UnevenBrick_Door_Round_1" parent="." instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 5)
+
+[node name="DoorFrame_Round_WoodDark_1" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 5)
+
+[node name="Door_1_Round_1" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.51, 0, 5)
+
+[node name="Wall_UnevenBrick_Door_Round_2" parent="." instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
+
+[node name="DoorFrame_Round_WoodDark_2" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
+
+[node name="Door_1_Round_2" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49, 0, 5)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_2" parent="." instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+
+[node name="Window_Wide_Round1_2" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+
+[node name="Wall_UnevenBrick_Straight_1" parent="." instance=ExtResource("23")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, 4)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_3" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, 2)
+
+[node name="Window_Wide_Round1_3" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, 2)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_4" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, 0)
+
+[node name="Window_Wide_Round1_4" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, 0)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_5" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, -2)
+
+[node name="Window_Wide_Round1_5" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, -2)
+
+[node name="Wall_UnevenBrick_Straight_2" parent="." instance=ExtResource("23")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 0, -4)
+
+[node name="Wall_UnevenBrick_Straight_3" parent="." instance=ExtResource("23")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3, 0, -5)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_6" parent="." instance=ExtResource("24")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1, 0, -5)
+
+[node name="Window_Wide_Round1_6" parent="." instance=ExtResource("28")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1, 0, -5)
+
+[node name="Wall_UnevenBrick_Door_Flat_1" parent="." instance=ExtResource("21")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1, 0, -5)
+
+[node name="DoorFrame_Flat_WoodDark_1" parent="." instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1, 0, -5)
+
+[node name="Door_2_Flat_1" parent="." instance=ExtResource("6")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.49, 0, -5)
+
+[node name="Wall_UnevenBrick_Straight_4" parent="." instance=ExtResource("23")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3, 0, -5)
+
+[node name="Wall_UnevenBrick_Straight_5" parent="." instance=ExtResource("23")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, -4)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_7" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, -2)
+
+[node name="Window_Wide_Round1_7" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, -2)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_8" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, 0)
+
+[node name="Window_Wide_Round1_8" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, 0)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_9" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, 2)
+
+[node name="Window_Wide_Round1_9" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, 2)
+
+[node name="Wall_UnevenBrick_Straight_6" parent="." instance=ExtResource("23")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 0, 4)
+
+[node name="Floor_WoodDark_1" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.02, -4)
+
+[node name="Floor_WoodDark_2" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.02, -2)
+
+[node name="Floor_WoodDark_3" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.02, 0)
+
+[node name="Floor_WoodDark_4" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.02, 2)
+
+[node name="Floor_WoodDark_5" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.02, 4)
+
+[node name="Floor_WoodDark_6" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.02, -4)
+
+[node name="Floor_WoodDark_7" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.02, -2)
+
+[node name="Floor_WoodDark_8" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.02, 0)
+
+[node name="Floor_WoodDark_9" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.02, 2)
+
+[node name="Floor_WoodDark_10" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.02, 4)
+
+[node name="Floor_WoodDark_11" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, -4)
+
+[node name="Floor_WoodDark_12" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, -2)
+
+[node name="Floor_WoodDark_13" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, 0)
+
+[node name="Floor_WoodDark_14" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, 2)
+
+[node name="Floor_WoodDark_15" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, 4)
+
+[node name="Floor_WoodDark_16" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.02, -4)
+
+[node name="Floor_WoodDark_17" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.02, -2)
+
+[node name="Floor_WoodDark_18" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.02, 0)
+
+[node name="Floor_WoodDark_19" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.02, 2)
+
+[node name="Floor_WoodDark_20" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.02, 4)
+
+[node name="Corner_Exterior_Wood_1" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -5)
+
+[node name="Corner_Exterior_Wood_2" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 5)
+
+[node name="Corner_Exterior_Wood_3" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -5)
+
+[node name="Corner_Exterior_Wood_4" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 5)
+
+[node name="Wall_Plaster_Window_Wide_Round_1" parent="." instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, 5)
+
+[node name="Window_Wide_Round1_10" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, 5)
+
+[node name="WindowShutters_Wide_Round_Open_1" parent="." instance=ExtResource("25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, 5)
+
+[node name="Wall_Plaster_Window_Wide_Flat_1" parent="." instance=ExtResource("18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3, 5)
+
+[node name="Window_Wide_Flat1_1" parent="." instance=ExtResource("27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3, 5)
+
+[node name="Wall_Plaster_Window_Wide_Flat_2" parent="." instance=ExtResource("18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, 5)
+
+[node name="Window_Wide_Flat1_2" parent="." instance=ExtResource("27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, 5)
+
+[node name="Wall_Plaster_Window_Wide_Round_2" parent="." instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 5)
+
+[node name="Window_Wide_Round1_11" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 5)
+
+[node name="WindowShutters_Wide_Round_Open_2" parent="." instance=ExtResource("25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 5)
+
+[node name="Wall_Plaster_WoodGrid_1" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, 4)
+
+[node name="Wall_Plaster_Window_Wide_Flat_3" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, 2)
+
+[node name="Window_Wide_Flat1_3" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, 2)
+
+[node name="Wall_Plaster_Window_Wide_Flat_4" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, 0)
+
+[node name="Window_Wide_Flat1_4" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, 0)
+
+[node name="Wall_Plaster_Window_Wide_Flat_5" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, -2)
+
+[node name="Window_Wide_Flat1_5" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, -2)
+
+[node name="Wall_Plaster_WoodGrid_2" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 3, -4)
+
+[node name="Wall_Plaster_Window_Thin_Round_1" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3, 3, -5)
+
+[node name="Window_Thin_Round1_1" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3, 3, -5)
+
+[node name="Wall_Plaster_Window_Thin_Round_2" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1, 3, -5)
+
+[node name="Window_Thin_Round1_2" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1, 3, -5)
+
+[node name="Wall_Plaster_Window_Thin_Round_3" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1, 3, -5)
+
+[node name="Window_Thin_Round1_3" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1, 3, -5)
+
+[node name="Wall_Plaster_Window_Thin_Round_4" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3, 3, -5)
+
+[node name="Window_Thin_Round1_4" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3, 3, -5)
+
+[node name="Wall_Plaster_WoodGrid_3" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, -4)
+
+[node name="Wall_Plaster_Window_Wide_Flat_6" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, -2)
+
+[node name="Window_Wide_Flat1_6" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, -2)
+
+[node name="Wall_Plaster_Window_Wide_Flat_7" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, 0)
+
+[node name="Window_Wide_Flat1_7" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, 0)
+
+[node name="Wall_Plaster_Window_Wide_Flat_8" parent="." instance=ExtResource("18")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, 2)
+
+[node name="Window_Wide_Flat1_8" parent="." instance=ExtResource("27")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, 2)
+
+[node name="Wall_Plaster_WoodGrid_4" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 3, 4)
+
+[node name="Floor_WoodDark_21" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.02, -4)
+
+[node name="Floor_WoodDark_22" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.02, -2)
+
+[node name="Floor_WoodDark_23" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.02, 0)
+
+[node name="Floor_WoodDark_24" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.02, 2)
+
+[node name="Floor_WoodDark_25" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.02, 4)
+
+[node name="Floor_WoodDark_26" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.02, -4)
+
+[node name="Floor_WoodDark_27" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.02, -2)
+
+[node name="Floor_WoodDark_28" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.02, 0)
+
+[node name="Floor_WoodDark_29" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.02, 2)
+
+[node name="Floor_WoodDark_30" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.02, 4)
+
+[node name="Floor_WoodDark_31" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.02, -4)
+
+[node name="Floor_WoodDark_32" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.02, -2)
+
+[node name="Floor_WoodDark_33" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.02, 0)
+
+[node name="Floor_WoodDark_34" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.02, 2)
+
+[node name="Floor_WoodDark_35" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.02, 4)
+
+[node name="Floor_WoodDark_36" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.02, -4)
+
+[node name="Floor_WoodDark_37" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.02, -2)
+
+[node name="Floor_WoodDark_38" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.02, 0)
+
+[node name="Floor_WoodDark_39" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.02, 2)
+
+[node name="Floor_WoodDark_40" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.02, 4)
+
+[node name="Corner_Exterior_Wood_5" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 3, -5)
+
+[node name="Corner_Exterior_Wood_6" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 3, 5)
+
+[node name="Corner_Exterior_Wood_7" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, -5)
+
+[node name="Corner_Exterior_Wood_8" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, 5)
+
+[node name="Wall_Plaster_Window_Thin_Round_5" parent="." instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6, 5)
+
+[node name="Window_Thin_Round1_5" parent="." instance=ExtResource("26")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6, 5)
+
+[node name="Wall_Plaster_Window_Wide_Round_3" parent="." instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6, 5)
+
+[node name="Window_Wide_Round1_12" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6, 5)
+
+[node name="Wall_Plaster_Window_Wide_Round_4" parent="." instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, 5)
+
+[node name="Window_Wide_Round1_13" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, 5)
+
+[node name="Wall_Plaster_Window_Thin_Round_6" parent="." instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, 5)
+
+[node name="Window_Thin_Round1_6" parent="." instance=ExtResource("26")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, 5)
+
+[node name="Wall_Plaster_WoodGrid_5" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, 4)
+
+[node name="Wall_Plaster_Window_Wide_Round_5" parent="." instance=ExtResource("19")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, 2)
+
+[node name="Window_Wide_Round1_14" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, 2)
+
+[node name="Wall_Plaster_WoodGrid_6" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, 0)
+
+[node name="Wall_Plaster_Window_Wide_Round_6" parent="." instance=ExtResource("19")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, -2)
+
+[node name="Window_Wide_Round1_15" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, -2)
+
+[node name="Wall_Plaster_WoodGrid_7" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 6, -4)
+
+[node name="Wall_Plaster_WoodGrid_8" parent="." instance=ExtResource("20")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3, 6, -5)
+
+[node name="Wall_Plaster_Straight_1" parent="." instance=ExtResource("16")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1, 6, -5)
+
+[node name="Wall_Plaster_Straight_2" parent="." instance=ExtResource("16")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1, 6, -5)
+
+[node name="Wall_Plaster_WoodGrid_9" parent="." instance=ExtResource("20")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3, 6, -5)
+
+[node name="Wall_Plaster_WoodGrid_10" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, -4)
+
+[node name="Wall_Plaster_Window_Wide_Round_7" parent="." instance=ExtResource("19")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, -2)
+
+[node name="Window_Wide_Round1_16" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, -2)
+
+[node name="Wall_Plaster_WoodGrid_11" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, 0)
+
+[node name="Wall_Plaster_Window_Wide_Round_8" parent="." instance=ExtResource("19")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, 2)
+
+[node name="Window_Wide_Round1_17" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, 2)
+
+[node name="Wall_Plaster_WoodGrid_12" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 6, 4)
+
+[node name="Floor_WoodDark_41" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6.02, -4)
+
+[node name="Floor_WoodDark_42" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6.02, -2)
+
+[node name="Floor_WoodDark_43" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6.02, 0)
+
+[node name="Floor_WoodDark_44" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6.02, 2)
+
+[node name="Floor_WoodDark_45" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6.02, 4)
+
+[node name="Floor_WoodDark_46" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.02, -4)
+
+[node name="Floor_WoodDark_47" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.02, -2)
+
+[node name="Floor_WoodDark_48" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.02, 0)
+
+[node name="Floor_WoodDark_49" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.02, 2)
+
+[node name="Floor_WoodDark_50" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 6.02, 4)
+
+[node name="Floor_WoodDark_51" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.02, -4)
+
+[node name="Floor_WoodDark_52" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.02, -2)
+
+[node name="Floor_WoodDark_53" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.02, 0)
+
+[node name="Floor_WoodDark_54" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.02, 2)
+
+[node name="Floor_WoodDark_55" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.02, 4)
+
+[node name="Floor_WoodDark_56" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6.02, -4)
+
+[node name="Floor_WoodDark_57" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6.02, -2)
+
+[node name="Floor_WoodDark_58" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6.02, 0)
+
+[node name="Floor_WoodDark_59" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6.02, 2)
+
+[node name="Floor_WoodDark_60" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6.02, 4)
+
+[node name="Corner_Exterior_Wood_9" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 6, -5)
+
+[node name="Corner_Exterior_Wood_10" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 6, 5)
+
+[node name="Corner_Exterior_Wood_11" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 6, -5)
+
+[node name="Corner_Exterior_Wood_12" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 6, 5)
+
+[node name="Roof_RoundTiles_8x10_1" parent="." instance=ExtResource("15")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9, 0)
+
+[node name="Roof_Front_Brick8_1" parent="." instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9, 5)
+
+[node name="Roof_Front_Brick8_2" parent="." instance=ExtResource("13")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 9, -5)
+
+[node name="Floor_WoodDark_61" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, -3, 3, 5.5)
+
+[node name="Balcony_Simple_Straight_1" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, 5)
+
+[node name="Floor_WoodDark_62" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, -1, 3, 5.5)
+
+[node name="Balcony_Simple_Straight_2" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3, 5)
+
+[node name="Floor_WoodDark_63" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 1, 3, 5.5)
+
+[node name="Balcony_Simple_Straight_3" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, 5)
+
+[node name="Floor_WoodDark_64" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 3, 3, 5.5)
+
+[node name="Balcony_Simple_Straight_4" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 5)
+
+[node name="Prop_Support_1" parent="." instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.55, -3.9, 0, 5)
+
+[node name="Prop_Support_2" parent="." instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.55, 3.9, 0, 5)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_10" parent="." instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 4)
+
+[node name="Window_Wide_Round1_18" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 4)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_11" parent="." instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 4)
+
+[node name="Window_Wide_Round1_19" parent="." instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 4)
+
+[node name="Wall_UnevenBrick_Straight_7" parent="." instance=ExtResource("23")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 0, 3)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_12" parent="." instance=ExtResource("24")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 0, 1)
+
+[node name="Window_Wide_Round1_20" parent="." instance=ExtResource("28")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 0, 1)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_13" parent="." instance=ExtResource("24")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7, 0, 0)
+
+[node name="Window_Wide_Round1_21" parent="." instance=ExtResource("28")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7, 0, 0)
+
+[node name="Wall_UnevenBrick_Window_Wide_Round_14" parent="." instance=ExtResource("24")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 5, 0, 0)
+
+[node name="Window_Wide_Round1_22" parent="." instance=ExtResource("28")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 5, 0, 0)
+
+[node name="Floor_WoodDark_65" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.02, 1)
+
+[node name="Floor_WoodDark_66" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.02, 3)
+
+[node name="Floor_WoodDark_67" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.02, 1)
+
+[node name="Floor_WoodDark_68" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.02, 3)
+
+[node name="Corner_Exterior_Wood_13" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="Corner_Exterior_Wood_14" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="Corner_Exterior_Wood_15" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="Corner_Exterior_Wood_16" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 4)
+
+[node name="Wall_Plaster_Window_Thin_Round_7" parent="." instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, 4)
+
+[node name="Window_Thin_Round1_7" parent="." instance=ExtResource("26")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, 4)
+
+[node name="Wall_Plaster_Window_Thin_Round_8" parent="." instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, 4)
+
+[node name="Window_Thin_Round1_8" parent="." instance=ExtResource("26")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, 4)
+
+[node name="Wall_Plaster_WoodGrid_13" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 3, 3)
+
+[node name="Wall_Plaster_WoodGrid_14" parent="." instance=ExtResource("20")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 3, 1)
+
+[node name="Wall_Plaster_Window_Thin_Round_9" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7, 3, 0)
+
+[node name="Window_Thin_Round1_9" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7, 3, 0)
+
+[node name="Wall_Plaster_Window_Thin_Round_10" parent="." instance=ExtResource("17")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 5, 3, 0)
+
+[node name="Window_Thin_Round1_10" parent="." instance=ExtResource("26")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 5, 3, 0)
+
+[node name="Floor_WoodDark_69" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.02, 1)
+
+[node name="Floor_WoodDark_70" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.02, 3)
+
+[node name="Floor_WoodDark_71" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.02, 1)
+
+[node name="Floor_WoodDark_72" parent="." instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.02, 3)
+
+[node name="Corner_Exterior_Wood_17" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, 0)
+
+[node name="Corner_Exterior_Wood_18" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, 4)
+
+[node name="Corner_Exterior_Wood_19" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 3, 0)
+
+[node name="Corner_Exterior_Wood_20" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 3, 4)
+
+[node name="Roof_RoundTiles_4x4_1" parent="." instance=ExtResource("14")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 6, 2)
+
+[node name="Roof_Front_Brick4_1" parent="." instance=ExtResource("12")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8, 6, 2)
+
+[node name="Prop_Chimney_1" parent="." instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 11, -3)
+
+[node name="Prop_Chimney_2" parent="." instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 11, -3)
+
+[node name="Prop_Vine1_1" parent="." instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 6, 5.05)
+
+[node name="Prop_Crate_1" parent="." instance=ExtResource("9")]
+transform = Transform3D(0.9397, 0, 0.342, 0, 1, 0, -0.342, 0, 0.9397, -4.8, 0, 5.6)
+
+[node name="Prop_Crate_2" parent="." instance=ExtResource("9")]
+transform = Transform3D(0.9397, 0, 0.342, 0, 1, 0, -0.342, 0, 0.9397, 4.8, 0, 5.6)
+
+[node name="Tabrakan" type="StaticBody3D" parent="."]
+
+[node name="Kotak1" type="CollisionShape3D" parent="Tabrakan"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, 0)
+shape = SubResource("b0")
+
+[node name="Kotak2" type="CollisionShape3D" parent="Tabrakan"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3, 2)
+shape = SubResource("b1")
+
+[node name="Cahaya" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.8, 4.8)
+light_color = Color(1, 0.85, 0.5, 1)
+light_energy = 1.5
+omni_range = 7.0

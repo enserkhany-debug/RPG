@@ -1,12 +1,12 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://c0ve40bc8yggm"]
 
 [ext_resource type="PackedScene" uid="uid://c703nxjmxsxbp" path="res://Player.tscn" id="1_c6gwx"]
 [ext_resource type="PackedScene" uid="uid://ccijffkhwiqym" path="res://Npc.tscn" id="2_1fphk"]
 [ext_resource type="PackedScene" uid="uid://b3228rvi40n5f" path="res://rumah3.tscn" id="3_js7pq"]
 [ext_resource type="PackedScene" uid="uid://bh6y71ukhbanf" path="res://Asset/Rumah2Tingkat.tscn" id="4_eu7l1"]
-[ext_resource type="Script" path="res://dunia.gd" id="dunia"]
-[ext_resource type="Script" path="res://medan.gd" id="medan"]
-[ext_resource type="Shader" path="res://air.gdshader" id="air"]
+[ext_resource type="Shader" uid="uid://dxydqdi1jsaus" path="res://air.gdshader" id="air"]
+[ext_resource type="Script" uid="uid://qoliqpjyf0h4" path="res://dunia.gd" id="dunia"]
+[ext_resource type="Script" uid="uid://b6n8ccpvsrkxi" path="res://medan.gd" id="medan"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2dftf"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -21,47 +21,49 @@ sky = SubResource("Sky_bcbcq")
 glow_enabled = true
 
 [sub_resource type="ShaderMaterial" id="airmat"]
+render_priority = 0
 shader = ExtResource("air")
 
 [sub_resource type="PlaneMesh" id="airmesh"]
 material = SubResource("airmat")
 size = Vector2(12000, 12000)
 
-[node name="World" type="Node3D"]
+[node name="World" type="Node3D" unique_id=384095156]
 script = ExtResource("dunia")
 
-[node name="Npc" parent="." instance=ExtResource("2_1fphk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 5.0, -1024)
+[node name="Npc" parent="." unique_id=349728067 instance=ExtResource("2_1fphk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 5, -1024)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1594040558]
 environment = SubResource("Environment_js7pq")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1949231367]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="CharacterBody3D" parent="." instance=ExtResource("1_c6gwx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 8.0, -1028)
+[node name="CharacterBody3D" parent="." unique_id=1427731885 instance=ExtResource("1_c6gwx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 8, -1028)
 
-[node name="Medan" type="Node3D" parent="."]
+[node name="Medan" type="Node3D" parent="." unique_id=694559936]
 script = ExtResource("medan")
 
-[node name="Rumah\'" type="Node" parent="."]
+[node name="Rumah\'" type="Node" parent="." unique_id=1259117087]
 
-[node name="Node3D" parent="Rumah\'" instance=ExtResource("3_js7pq")]
+[node name="Node3D" parent="Rumah\'" unique_id=359993705 instance=ExtResource("3_js7pq")]
 transform = Transform3D(0.971618, 0, -0.236556, 0, 1, 0, 0.236556, 0, 0.971618, 36.9429, 5.10961, -1049.55)
 
-[node name="Node3D3" parent="Rumah\'" instance=ExtResource("3_js7pq")]
+[node name="Node3D3" parent="Rumah\'" unique_id=965537454 instance=ExtResource("3_js7pq")]
 transform = Transform3D(-0.717064, 0, 0.697007, 0, 1, 0, -0.697007, 0, -0.717064, 36.9429, 4.70762, -1007.21)
 
-[node name="Node3D4" parent="Rumah\'" instance=ExtResource("3_js7pq")]
+[node name="Node3D4" parent="Rumah\'" unique_id=773806177 instance=ExtResource("3_js7pq")]
 transform = Transform3D(0.914769, 0.0034562, 0.403963, -0.00259793, 0.999993, -0.00267269, -0.403969, 0.00139543, 0.914771, 7.08947, 4.70669, -1048.1)
 
-[node name="Node3D2" parent="Rumah\'" instance=ExtResource("4_eu7l1")]
+[node name="Node3D2" parent="Rumah\'" unique_id=1168838545 instance=ExtResource("4_eu7l1")]
 transform = Transform3D(0.682423, 0, -0.730957, 0, 1, 0, 0.730957, 0, 0.682423, 63.4661, 4.95529, -1027.83)
 
-[node name="Node3D5" parent="Rumah\'" instance=ExtResource("4_eu7l1")]
+[node name="Node3D5" parent="Rumah\'" unique_id=2000579782 instance=ExtResource("4_eu7l1")]
 transform = Transform3D(-0.508861, 0, 0.860849, 0, 1, 0, -0.860849, 0, -0.508861, 13.7251, 4.87672, -1027.83)
 
-[node name="Laut" type="MeshInstance3D" parent="."]
+[node name="Laut" type="MeshInstance3D" parent="." unique_id=2054628508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6582413, 0.0036621094, 0.26782227)
 mesh = SubResource("airmesh")
