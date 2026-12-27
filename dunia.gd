@@ -62,6 +62,9 @@ func _ready():
 		buat_jembatan(Vector3(j[0], j[1], j[2]), Vector3(j[3], j[4], j[5]))
 	perbarui_blok(1000)
 
+	add_child(load("res://pengaturan.gd").new())
+	
+	
 func buat_langit():
 	var derau := FastNoiseLite.new()
 	derau.frequency = 0.012

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cnc7tgfyfgs45"]
+
+[ext_resource type="Script" uid="uid://cxaivwtygtihm" path="res://loading.gd" id="1_gov4d"]
+
+[node name="Loading" type="Control" unique_id=965498518]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gov4d")
