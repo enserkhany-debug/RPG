@@ -52,7 +52,10 @@ func _ready():
 	matahari.directional_shadow_max_distance = 35.0
 
 	muat_model()
+	beri_angin()
 	muat_data()
+	add_child(load("res://tembok.gd").new())
+	add_child(load("res://rumput.gd").new())
 	buat_collision()
 	buat_papan()
 	for j in info.jembatan:
@@ -99,6 +102,25 @@ func muat_model():
 			daftar.append([mi.mesh, t])
 		bagian.append(daftar)
 		asli.free()
+
+# rumput, bunga, pakis, dan semak bergoyang
+func beri_angin():
+	var shader: Shader = load("res://angin.gdshader")
+	for id in range(17, 22):
+		for b in bagian[id]:
+			var mesh: Mesh = b[0].duplicate()
+			for i in mesh.get_surface_count():
+				var lama := mesh.surface_get_material(i) as BaseMaterial3D
+				if lama == null:
+					continue
+				var baru := ShaderMaterial.new()
+				baru.shader = shader
+				baru.set_shader_parameter("gambar", lama.albedo_texture)
+				baru.set_shader_parameter("warna", lama.albedo_color)
+				baru.set_shader_parameter("pakai_warna_titik", lama.vertex_color_use_as_albedo)
+				baru.set_shader_parameter("potong", lama.alpha_scissor_threshold if lama.transparency != 0 else 0.0)
+				mesh.surface_set_material(i, baru)
+			b[0] = mesh
 
 func muat_data():
 	var d := FileAccess.get_file_as_bytes("res://Dunia/alam.bin").to_float32_array()
