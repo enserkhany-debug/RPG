@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cecirj3ly7gh3"
+path="res://.godot/imported/Axe_Bronze.obj-58b3f4f62efae640043a80d085dba7cf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Axe_Bronze.obj-58b3f4f62efae640043a80d085dba7cf.mesh"]
+
+source_file="res://Fantasy Props MegaKit[Standard]/Exports/OBJ/Axe_Bronze.obj"
+dest_files=["res://.godot/imported/Axe_Bronze.obj-58b3f4f62efae640043a80d085dba7cf.mesh", "res://.godot/imported/Axe_Bronze.obj-58b3f4f62efae640043a80d085dba7cf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

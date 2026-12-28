@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://c703nxjmxsxbp"]
 
 [ext_resource type="Script" uid="uid://dbk68s5q8qrnf" path="res://Player/character_body_3d.gd" id="1_xhfnw"]
+[ext_resource type="ArrayMesh" uid="uid://tcqj8yx7deay" path="res://Player/Mc/KnightWitch.obj" id="2_kpjcp"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yqryo"]
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_3thi3"]
 
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=632577693]
 script = ExtResource("1_xhfnw")
@@ -14,8 +13,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_yqryo")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=936416718]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-mesh = SubResource("CapsuleMesh_3thi3")
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+mesh = ExtResource("2_kpjcp")
 
 [node name="SpringArm3D" type="SpringArm3D" parent="." unique_id=1923578326]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)

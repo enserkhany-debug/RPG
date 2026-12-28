@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://o1qrml6tc8en"
+path="res://.godot/imported/BookGroup_Small_1.obj-836a771e172c97a92923b3d718b53ebc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/BookGroup_Small_1.obj-836a771e172c97a92923b3d718b53ebc.mesh"]
+
+source_file="res://Fantasy Props MegaKit[Standard]/Exports/OBJ/BookGroup_Small_1.obj"
+dest_files=["res://.godot/imported/BookGroup_Small_1.obj-836a771e172c97a92923b3d718b53ebc.mesh", "res://.godot/imported/BookGroup_Small_1.obj-836a771e172c97a92923b3d718b53ebc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
