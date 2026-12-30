@@ -55,7 +55,9 @@ func _ready():
 	beri_angin()
 	muat_data()
 	add_child(load("res://tembok.gd").new())
+	add_child(load("res://kota.gd").new())
 	add_child(load("res://rumput.gd").new())
+	add_child(load("res://peta.gd").new())
 	buat_collision()
 	buat_papan()
 	for j in info.jembatan:
@@ -63,8 +65,6 @@ func _ready():
 	perbarui_blok(1000)
 
 	add_child(load("res://pengaturan.gd").new())
-	add_child(load("res://peta.gd").new())
-	add_child(load("res://suasana.gd").new())
 	
 	
 func buat_langit():
@@ -108,23 +108,18 @@ func muat_model():
 		bagian.append(daftar)
 		asli.free()
 
-# daun pohon, rumput, bunga, pakis, dan semak bergoyang
+# rumput, bunga, pakis, dan semak bergoyang
 func beri_angin():
-	var semak: Shader = load("res://angin.gdshader")
-	var daun: Shader = load("res://angin_pohon.gdshader")
-	for id in range(22):
-		if id >= 14 and id < 17:  # batu tidak bergoyang
-			continue
+	var shader: Shader = load("res://angin.gdshader")
+	for id in range(17, 22):
 		for b in bagian[id]:
 			var mesh: Mesh = b[0].duplicate()
 			for i in mesh.get_surface_count():
 				var lama := mesh.surface_get_material(i) as BaseMaterial3D
 				if lama == null:
 					continue
-				if id < 14 and lama.transparency == 0:  # batang tetap diam
-					continue
 				var baru := ShaderMaterial.new()
-				baru.shader = daun if id < 14 else semak
+				baru.shader = shader
 				baru.set_shader_parameter("gambar", lama.albedo_texture)
 				baru.set_shader_parameter("warna", lama.albedo_color)
 				baru.set_shader_parameter("pakai_warna_titik", lama.vertex_color_use_as_albedo)
@@ -262,22 +257,15 @@ func _process(delta):
 	matahari.rotation = Vector3(-sudut, deg_to_rad(-30), 0)
 	var terang: float = clamp(sin(sudut) * 2.0, 0.0, 1.0)
 	matahari.light_energy = terang * 0.6
-	# matahari jingga saat terbit dan terbenam
-	matahari.light_color = Color(1.0, 0.55, 0.3).lerp(Color(1.0, 0.97, 0.92), clamp(sin(sudut) * 2.0, 0.0, 1.0))
 	matahari.visible = terang > 0.0
 	langit.set_shader_parameter("terang", terang)
 	langit.set_shader_parameter("arah_matahari", matahari.global_basis.z)
 	langit.set_shader_parameter("geser", fmod(Time.get_ticks_msec() * 0.000004, 100.0))
 	env.ambient_light_color = Color(0.22, 0.28, 0.45).lerp(Color(0.55, 0.6, 0.68), terang)
 	env.ambient_light_energy = lerp(1.1, 0.65, terang)
-	bulan.rotation = Vector3(-sudut - PI, deg_to_rad(-30), 0)  # searah bulan di langit
-	bulan.light_energy = 0.45 * (1.0 - terang)
+	bulan.light_energy = 0.35 * (1.0 - terang)
 	bulan.visible = terang < 1.0
-	var senja: float = 1.0 - clamp(abs(sin(sudut)) * 3.0, 0.0, 1.0)
-	env.fog_light_color = Color(0.05, 0.09, 0.19).lerp(Color(0.55, 0.66, 0.78), terang).lerp(Color(0.75, 0.42, 0.28), senja * 0.6)
-	# saat senja tanah jangan terlalu gelap
-	env.ambient_light_color = env.ambient_light_color.lerp(Color(0.72, 0.52, 0.48), senja * 0.7)
-	env.ambient_light_energy += senja * 0.45
+	env.fog_light_color = Color(0.06, 0.09, 0.17).lerp(Color(0.55, 0.66, 0.78), terang)
 	label.text = "%02d:%02d  |  FPS %d" % [int(jam), int(fmod(jam, 1.0) * 60), Engine.get_frames_per_second()]
 	perbarui_blok(1)
 
